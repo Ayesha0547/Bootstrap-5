@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Invoice - CodeNest</title>
+  <link href="css/style.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+</head>
+<body>
+  <div class="container py-5">
+    <h2 class="fw-bold mb-4">Invoice</h2>
+    <table class="table table-bordered">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Service</th>
+          <th>Price</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>Web Development</td><td>$300</td></tr>
+        <tr><td>2</td><td>UI/UX Design</td><td>$200</td></tr>
+        <tr><td colspan="2" class="text-end fw-bold">Total</td><td>$500</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+
+
+
+
+
+  <!-- Invoice Generator -->
+<section class="py-5">
+  <div class="container bg-light p-4" id="invoice">
+    <h2 class="fw-bold">🧾 Invoice</h2>
+    <p>Client: John Doe</p>
+    <p>Service: Web App</p>
+    <p>Total: $500</p>
+    <button class="btn btn-primary" onclick="downloadInvoice()">Download PDF</button>
+  </div>
+</section>
+
+</body>
+</html>

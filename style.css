@@ -1,0 +1,129 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f8f9fa;
+}
+
+.btn-primary {
+  background-color: #4e8df5;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #356de5;
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.card {
+  border: none;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+footer {
+  background-color: #212529;
+  color: #fff;
+}
+
+footer p {
+  margin-bottom: 0;
+}
+
+
+
+
+
+
+
+.dark-mode {
+  background-color: #121212 !important;
+  color: #f1f1f1 !important;
+}
+
+.dark-mode .navbar {
+  background-color: #1f1f1f !important;
+}
+
+.dark-mode .card,
+.dark-mode .bg-white {
+  background-color: #1e1e1e !important;
+  color: #ddd !important;
+}
+
+.dark-mode footer {
+  background-color: #101010 !important;
+}
+
+
+
+
+
+
+
+.counter {
+  font-size: 2.5rem;
+  color: #0d6efd;
+  transition: all 0.3s ease-in-out;
+}
+
+
+
+
+
+
+
+
+
+
+
+.dark-mode {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+.dark-mode a,
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode p {
+  color: #ffffff !important;
+}
+
+.dark-mode .bg-light {
+  background-color: #1e1e1e !important;
+}
+
+.dark-mode .navbar,
+.dark-mode .card,
+.dark-mode .form-control {
+  background-color: #1e1e1e !important;
+  color: #ffffff !important;
+  border-color: #444;
+}
+
+.timeline-step {
+  background-color: #fff;
+  border: 2px solid #0d6efd;
+  transition: all 0.3s ease;
+}
+
+.timeline-step:hover {
+  background-color: #0d6efd;
+  color: #fff;
+}
+
+.timeline-step:hover .timeline-icon {
+  transform: scale(1.2);
+}
+
+.timeline-icon {
+  font-size: 2rem;
+  transition: transform 0.3s ease;
+}
+
